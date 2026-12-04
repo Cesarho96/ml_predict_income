@@ -39,7 +39,7 @@
 # abre el PR cuando sale una nueva (.github/dependabot.yml), pasa por CI y el escaneo, y
 # así llegan los parches de Debian sin que nadie tenga que acordarse. El tag se deja sólo
 # para que un humano sepa qué es; Docker usa el digest.
-FROM python:3.11-slim@sha256:e41613d42d4891e4930f79523f93f81bbc7632584ec65e36ab055f41a800b41e AS python-oficial
+FROM python:3.11-slim@sha256:7032841967d07aa3353905945dc186901c89b6b319c61425f4439f677a4a8a34 AS python-oficial
 
 # ----------------------------------------------------------------- builder: servicio
 FROM python-oficial AS builder
